@@ -17,10 +17,6 @@ emulator and no MoltenVK or Vulkan at run time.
 > Tested on one machine only: Apple M5, 16 GB, macOS 26. Apple Silicon and macOS 26 are required; other configurations
 > are untested. The recompiled modules of a large title take several GB of disk (3.7 GB for Sons of Sparta).
 
-![God of War: Sons of Sparta running natively](assets/cyclops.gif)
-
-*Boss fight, native build on Apple M5, 1080p; frame rate in the capture's title bar.*
-
 ## Status
 
 | Title | Engine | Status |
